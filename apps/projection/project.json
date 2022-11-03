@@ -20,7 +20,8 @@
           "apps/projection/src/assets"
         ],
         "styles": ["apps/projection/src/styles.scss"],
-        "scripts": []
+        "scripts": [],
+        "allowedCommonJsDependencies": ["seedrandom"]
       },
       "configurations": {
         "production": {
